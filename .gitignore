@@ -1,0 +1,7 @@
+bin/
+*.class
+*.tmp
+*.log
+sources.txt
+dist/worker_package/
+dist/rmi_core_bundle/
